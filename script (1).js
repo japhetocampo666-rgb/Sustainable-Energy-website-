@@ -1,12 +1,4 @@
-// =====================================
-// ECOPULSE
-// =====================================
-
-
-// =====================================
-// CAROUSEL
-// =====================================
-
+/
 document.addEventListener("DOMContentLoaded", function () {
 
     const cards = document.querySelectorAll(".energy-card");
