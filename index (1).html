@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPulse | Renewable Energy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="logo">Eco<span>Pulse</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#energy">Energy</a>
+            <a href="#initiatives">Initiatives</a>
+            <a href="#involved">Get Involved</a>
+        </nav>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </header>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-text">
+            <p class="small-title">POWERING A CLEANER FUTURE</p>
+
+            <h1>
+                Energy for
+                <span>Tomorrow.</span>
+            </h1>
+
+            <p>
+                Discover how solar, wind, and hydroelectric power
+                can create cleaner and more sustainable communities.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#energy" class="main-btn">
+                    Explore Energy
+                </a>
+
+                <a href="#involved" class="secondary-btn">
+                    Get Involved
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="energy-orbit">
+                <div class="orbit-circle"></div>
+                <div class="sun">☀</div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <p class="section-label">WHY RENEWABLE ENERGY?</p>
+
+        <h2>
+            The future doesn't have to
+            depend on fossil fuels.
+        </h2>
+
+        <p class="intro-text">
+            Renewable energy comes from naturally replenished sources
+            such as sunlight, wind, and moving water. These technologies
+            can help reduce greenhouse-gas emissions while providing
+            cleaner ways to produce electricity.
+        </p>
+
+    </section>
+
+<section id="energy" class="energy-section">
+
+    <div class="section-heading">
+        <div>
+            <p class="section-label">EXPLORE</p>
+            <h2>Three Sources of Clean Energy</h2>
+        </div>
+
+        <div class="carousel-buttons">
+            <button id="prevBtn">←</button>
+            <button id="nextBtn">→</button>
+        </div>
+    </div>
+
+    <div class="carousel" id="energyCarousel">
+
+        <article class="energy-card active">
+
+            <div class="energy-image solar-image"></div>
+
+            <div class="energy-content">
+
+                <span class="energy-number">01</span>
+
+                <h3>Solar Energy</h3>
+
+                <p>
+                    Solar panels capture energy from sunlight
+                    and convert it into electricity.
+                </p>
+
+                <a href="details.html?topic=solar" class="learn-btn">
+                    Learn More →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <article class="energy-card">
+
+            <div class="energy-image wind-image"></div>
+
+            <div class="energy-content">
+
+                <span class="energy-number">02</span>
+
+                <h3>Wind Energy</h3>
+
+                <p>
+                    Wind turbines use moving air to rotate
+                    blades and generate electricity.
+                </p>
+
+                <a href="details.html?topic=wind" class="learn-btn">
+                    Learn More →
+                </a>
+
+            </div>
+
+        </article>
+
+
+        <article class="energy-card">
+
+            <div class="energy-image hydro-image"></div>
+
+            <div class="energy-content">
+
+                <span class="energy-number">03</span>
+
+                <h3>Hydroelectric Power</h3>
+
+                <p>
+                    Hydroelectric systems use moving water
+                    to turn turbines and generate electricity.
+                </p>
+
+                <a href="details.html?topic=hydro" class="learn-btn">
+                    Learn More →
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <div class="carousel-dots">
+
+        <button class="dot active" data-slide="0"></button>
+        <button class="dot" data-slide="1"></button>
+        <button class="dot" data-slide="2"></button>
+
+    </div>
+
+</section>
+
+            <!-- SOLAR -->
+            <article class="energy-card active">
+
+                <div class="energy-image solar-image"></div>
+
+                <div class="energy-content">
+
+                    <span class="energy-number">01</span>
+
+                    <h3>Solar Energy</h3>
+
+                    <p>
+                        Solar panels capture energy from sunlight and
+                        convert it into electricity using photovoltaic cells.
+                    </p>
+
+                    <a href="details.html?topic=solar" class="learn-btn">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- WIND -->
+            <article class="energy-card">
+
+                <div class="energy-image wind-image"></div>
+
+                <div class="energy-content">
+
+                    <span class="energy-number">02</span>
+
+                    <h3>Wind Energy</h3>
+
+                    <p>
+                        Wind turbines use the movement of air to rotate
+                        blades connected to generators that produce electricity.
+                    </p>
+
+                    <a href="details.html?topic=wind" class="learn-btn">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- HYDRO -->
+            <article class="energy-card">
+
+                <div class="energy-image hydro-image"></div>
+
+                <div class="energy-content">
+
+                    <span class="energy-number">03</span>
+
+                    <h3>Hydroelectric Power</h3>
+
+                    <p>
+                        Hydroelectric systems use moving or falling water
+                        to turn turbines and generate electricity.
+                    </p>
+
+                    <a href="details.html?topic=hydro" class="learn-btn">
+                        Learn More →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="carousel-dots">
+            <span class="dot active" onclick="showSlide(0)"></span>
+            <span class="dot" onclick="showSlide(1)"></span>
+            <span class="dot" onclick="showSlide(2)"></span>
+        </div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section">
+
+        <p class="section-label">HOW IT HELPS</p>
+
+        <h2>Why Clean Energy Matters</h2>
+
+        <div class="benefit-grid">
+
+            <div class="benefit-card">
+                <div class="icon">🌎</div>
+                <h3>Climate Action</h3>
+                <p>
+                    Renewable energy can reduce reliance on fossil-fuel
+                    electricity generation and help lower greenhouse-gas emissions.
+                </p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="icon">♻️</div>
+                <h3>Natural Resources</h3>
+                <p>
+                    Solar radiation, wind, and flowing water are naturally
+                    replenished resources that can support long-term energy needs.
+                </p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="icon">⚡</div>
+                <h3>Energy Innovation</h3>
+                <p>
+                    New technologies allow students and communities to
+                    explore smarter and more sustainable energy systems.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO -->
+    <section class="video-section">
+
+        <div class="video-text">
+
+            <p class="section-label">WATCH & LEARN</p>
+
+            <h2>
+                Renewable Energy
+                Explained
+            </h2>
+
+            <p>
+                Watch an educational overview of how solar, wind,
+                and hydropower technologies generate electricity.
+            </p>
+
+        </div>
+
+        <div class="video-box">
+
+            <iframe
+                src="https://www.youtube.com/embed/phrCx_oow1E"
+                title="Renewable Energy Explained"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT INITIATIVES -->
+    <section id="initiatives" class="initiative-section">
+
+        <p class="section-label">STUDENTS CAN MAKE A DIFFERENCE</p>
+
+        <h2>Student-Led Sustainability</h2>
+
+        <div class="initiative-grid">
+
+            <div class="initiative-card">
+                <span>01</span>
+                <h3>Campus Solar Projects</h3>
+                <p>
+                    Students can study how rooftop solar systems
+                    could support school buildings and facilities.
+                </p>
+            </div>
+
+            <div class="initiative-card">
+                <span>02</span>
+                <h3>Energy-Saving Campaigns</h3>
+                <p>
+                    School organizations can promote responsible
+                    electricity use through awareness campaigns.
+                </p>
+            </div>
+
+            <div class="initiative-card">
+                <span>03</span>
+                <h3>Clean-Tech Projects</h3>
+                <p>
+                    ICT and engineering students can experiment with
+                    sensors, monitoring systems, and renewable-energy concepts.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GET INVOLVED -->
+    <section id="involved" class="involved-section">
+
+        <div>
+
+            <p class="section-label">TAKE ACTION</p>
+
+            <h2>
+                Start Your Own
+                Clean-Energy Journey.
+            </h2>
+
+            <p>
+                You don't have to be an engineer to contribute.
+                Learn, experiment, participate in school projects,
+                and share reliable information about sustainability.
+            </p>
+
+        </div>
+
+        <div class="action-list">
+
+            <div>
+                <span>01</span>
+                <p>Learn about renewable technologies</p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <p>Join environmental or STEM organizations</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <p>Create a small clean-tech project</p>
+            </div>
+
+            <div>
+                <span>04</span>
+                <p>Promote responsible energy use at school</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        <div class="logo">Eco<span>Pulse</span></div>
+        <p>Learning today. Powering tomorrow.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+                </html>
+    
